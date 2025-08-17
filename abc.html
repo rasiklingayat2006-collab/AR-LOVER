@@ -1,0 +1,29 @@
+<html> 
+<head>
+<title>temp</title>
+<script>
+function CTF()
+{
+var a,b;
+a=f1.t1.value
+b=((a*9/5)+32)
+f1.t2.value=b
+}
+function FTC()
+{
+var a,b;
+a=f1.t2.value
+b=((a-32)*5/9)
+f1.t1.value=b
+}
+
+</script>
+</head>
+<body>
+<form id="f1">
+Enter temperature in celsius=<input name="t1" onblur="CTF()"><br>
+Enter temperature in fahrenheit=<input name="t2" onblur="FTC()"><br>
+</form>
+</body>
+</html>
+
